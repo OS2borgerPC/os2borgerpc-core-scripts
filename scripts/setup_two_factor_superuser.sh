@@ -11,6 +11,7 @@
 #    A valid value is 26 characters consisting of A-Z 0-9
 #   (at least that's the format /usr/bin/google-authenticator generates)
 # here is an additional comment for version 2
+# here is an additional comment for version 3
 
 set -x
 

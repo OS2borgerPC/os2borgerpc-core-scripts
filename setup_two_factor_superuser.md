@@ -1,6 +1,6 @@
 ---
 title: "Totrinsbekræftelse for superuser"
-version: 2
+version: 3
 parent: "Sikkerhed"
 source: scripts/setup_two_factor_superuser.sh
 compatibility:
@@ -44,6 +44,7 @@ At bruge samme sikkerhedsnøgle for flere computere betyder, at du kan logge ind
 Det kan også være relevant at køre scriptet "Login - Ændr login-timeout", da det kan være svært at nå at indtaste kode og totrinsbekræftelse på de 10 sekunder der normalt går, før der logges automatisk ind på Borger-kontoen.
 
 Version 2 - lille ændring i script
+Version 3 - lille ændring i script
 
 ---------------
 
