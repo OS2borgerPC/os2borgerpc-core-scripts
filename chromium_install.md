@@ -1,6 +1,6 @@
 ---
 title: "Installér Chromium på Kiosk"
-version: 2
+version: 3
 parent: "Kiosk"
 source: scripts/chromium_install.sh
 parameters:
