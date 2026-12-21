@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added author, contribution, governance and security documentation.
+- Moved script descriptions to `descriptions/`; consumers must update their paths.
+
 ## [v1.0.1](https://github.com/OS2borgerPC/os2borgerpc-core-scripts/releases/tag/v1.0.1) - 2025-02-06
 
 - Changed Princh printer setup to use `princh-setup` instead of `lpadmin`.
