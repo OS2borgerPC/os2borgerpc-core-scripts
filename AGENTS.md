@@ -11,12 +11,17 @@
 
 When adding or changing descriptions, check that:
 
+- Each description has a unique, non-empty `uid` in its YAML front matter.
+- UIDs consist of lowercase words separated by underscores. Use the Markdown
+  filename without `.md` for new UIDs where practical.
+- UIDs remain unchanged when filenames or content change. 
 - Each `source` points to an existing script relative to the repository root.
 - A script is referenced by at most one description.
 - Each description has an integer `version` in its YAML front matter, starting
   at 1 for a new script.
 - Whenever a script changes, increment the `version` by 1 in the description
   that references it, even if the description otherwise does not change.
+
 
 Do not run scripts that modify the host system merely to validate descriptions.
 

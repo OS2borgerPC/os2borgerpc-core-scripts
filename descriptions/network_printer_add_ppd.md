@@ -31,6 +31,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "network_printer_add_ppd"
 ---
 
 ## Beskrivelse

@@ -10,6 +10,7 @@ parameters:
     mandatory: false
 compatibility:
   - "BorgerPC"
+uid: "get_daily_login_count"
 ---
 
 ## Beskrivelse

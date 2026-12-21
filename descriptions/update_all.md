@@ -8,6 +8,7 @@ compatibility:
   - "22.04"
   - "BorgerPC"
   - "Kiosk"
+uid: "update_all"
 ---
 
 ## Beskrivelse

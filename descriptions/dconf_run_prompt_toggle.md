@@ -13,6 +13,7 @@ compatibility:
   - "22.04"
   - "BorgerPC"
 included_in_image: true
+uid: "dconf_run_prompt_toggle"
 ---
 
 ## Beskrivelse

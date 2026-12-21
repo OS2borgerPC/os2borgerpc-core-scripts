@@ -15,6 +15,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "chrome_chromium_policy_homepage"
 ---
 
 ## Beskrivelse

@@ -13,6 +13,7 @@ compatibility:
   - "BorgerPC"
 included_in_image: true
 hidden: true
+uid: "set_user_as_default_lightdm_user"
 ---
 
 ## Beskrivelse

@@ -9,6 +9,7 @@ compatibility:
   - "BorgerPC"
 included_in_image: true
 hidden: true
+uid: "dconf_disable_lock_menu"
 ---
 
 ## Beskrivelse

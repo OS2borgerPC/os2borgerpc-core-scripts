@@ -9,6 +9,7 @@ compatibility:
   - "BorgerPC"
 included_in_image: true
 hidden: true
+uid: "remove_new_release_message"
 ---
 
 ## Beskrivelse

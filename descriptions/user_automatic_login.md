@@ -15,6 +15,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "user_automatic_login"
 ---
 
 ## Beskrivelse

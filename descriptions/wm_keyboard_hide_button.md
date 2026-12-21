@@ -23,6 +23,7 @@ parameters:
 compatibility: 
   - "22.04"
   - "Kiosk"
+uid: "wm_keyboard_hide_button"
 ---
 
 ## Beskrivelse

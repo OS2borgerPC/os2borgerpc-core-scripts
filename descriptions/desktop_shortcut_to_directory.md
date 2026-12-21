@@ -19,6 +19,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "desktop_shortcut_to_directory"
 ---
 
 ## Beskrivelse

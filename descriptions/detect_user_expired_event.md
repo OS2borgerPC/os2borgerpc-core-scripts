@@ -7,6 +7,7 @@ compatibility:
   - "22.04"
   - "BorgerPC"
 security: true
+uid: "detect_user_expired_event"
 ---
 
 ## Beskrivelse

@@ -6,6 +6,7 @@ parameters:
 compatibility:
   - "BorgerPC"
   - "22.04"
+uid: "prevent_crontab_persistence"
 ---
 
 ## Beskrivelse

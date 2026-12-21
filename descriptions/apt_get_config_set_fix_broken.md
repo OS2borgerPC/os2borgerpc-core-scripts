@@ -14,6 +14,7 @@ compatibility:
   - "Kiosk"
 included_in_image: true
 hidden: true
+uid: "apt_get_config_set_fix_broken"
 ---
 
 ## Beskrivelse

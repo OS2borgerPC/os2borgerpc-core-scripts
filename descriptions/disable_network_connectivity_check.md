@@ -7,6 +7,7 @@ parameters:
 compatibility: 
   - "22.04"
   - "BorgerPC"
+uid: "disable_network_connectivity_check"
 ---
 
 ## Beskrivelse

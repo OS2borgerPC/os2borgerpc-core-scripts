@@ -7,6 +7,7 @@ compatibility:
   - "22.04"
   - "BorgerPC"
 security: true
+uid: "detect_sudo_event"
 ---
 
 ## Beskrivelse

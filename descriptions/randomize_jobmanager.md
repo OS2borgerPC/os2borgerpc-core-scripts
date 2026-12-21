@@ -14,6 +14,7 @@ compatibility:
   - "Kiosk"
 included_in_image: true
 hidden: true
+uid: "randomize_jobmanager"
 ---
 
 ## Beskrivelse

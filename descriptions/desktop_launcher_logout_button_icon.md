@@ -23,6 +23,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "desktop_launcher_logout_button_icon"
 ---
 
 ## Beskrivelse

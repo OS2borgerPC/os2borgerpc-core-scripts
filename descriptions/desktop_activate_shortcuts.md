@@ -9,6 +9,7 @@ compatibility:
   - "BorgerPC"
 included_in_image: true
 hidden: true
+uid: "desktop_activate_shortcuts"
 ---
 
 ## Beskrivelse

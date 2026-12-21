@@ -26,6 +26,7 @@ parameters:
     mandatory: false
 compatibility:
   - "BorgerPC"
+uid: "always_logout_after_time_visual"
 ---
 
 ## Beskrivelse

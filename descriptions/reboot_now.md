@@ -7,6 +7,7 @@ compatibility:
   - "22.04"
   - "BorgerPC"
   - "Kiosk"
+uid: "reboot_now"
 ---
 
 ## Beskrivelse

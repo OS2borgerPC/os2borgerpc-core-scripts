@@ -27,6 +27,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "inactivity_logout_after_time"
 ---
 
 ## Beskrivelse

@@ -15,6 +15,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "dconf_change_login_bg"
 ---
 
 ## Beskrivelse
