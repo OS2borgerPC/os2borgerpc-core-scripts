@@ -11,13 +11,6 @@
 
 When adding or changing descriptions, check that:
 
-- Each description has a non-empty `uid` in its YAML front matter and that UIDs
-  are unique across descriptions. Report missing or duplicate UIDs; older
-  descriptions may not yet have one.
-- UIDs consist of lowercase words separated by underscores. For new UIDs, use the
-  Markdown filename without `.md` where practical; adapt names containing
-  characters that do not fit the convention.
-- An assigned UID remains unchanged, even if the filename or content changes.
 - Each `source` points to an existing script relative to the repository root.
 
 Do not run scripts that modify the host system merely to validate descriptions.
