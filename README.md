@@ -1,6 +1,11 @@
 # os2borgerpc-core-scripts
 A suite of widely used OS2Borgerpc scripts maintained by the OS2BorgerPC project.
 
+# Repository structure
+
+- `descriptions/` contains the Markdown descriptions and metadata for core scripts.
+- `scripts/` contains the script files referenced by the descriptions' `source` fields, relative to the repository root.
+
 # Releases
 
 Regular GitHub releases are used. For detailed instructions, see the [GitHub documentation on creating a release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release). 
