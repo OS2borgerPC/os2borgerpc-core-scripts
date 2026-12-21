@@ -13,6 +13,7 @@ compatibility:
   - "BorgerPC"
 included_in_image: true
 hidden: true
+uid: "grub_set_password"
 ---
 
 ## Beskrivelse

@@ -14,6 +14,7 @@ parameters:
     mandatory: false
 compatibility:
   - "BorgerPC"
+uid: "dconf_ubuntu_dock_adjust"
 ---
 
 ## Beskrivelse

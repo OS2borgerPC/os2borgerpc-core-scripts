@@ -14,6 +14,7 @@ compatibility:
   - "Kiosk"
 included_in_image: true
 hidden: true
+uid: "apt_get_config_set_dpkg_lock_timeout"
 ---
 ## Beskrivelse
 Indstillingen dpkg lock timeout påvirker, hvor længe apt-get kommandoen vil vente på, at dpkg låsen frigives, før den giver en timeout.

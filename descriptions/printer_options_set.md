@@ -27,6 +27,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "printer_options_set"
 ---
 
 ## Beskrivelse

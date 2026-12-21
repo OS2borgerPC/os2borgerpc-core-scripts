@@ -5,6 +5,7 @@ source: scripts/chrome_search_provider_fix.sh
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "chrome_search_provider_fix"
 ---
 
 ## Beskrivelse

@@ -11,6 +11,7 @@ parameters:
 compatibility: 
   - "22.04"
   - "Kiosk"
+uid: "vnc_and_ssh_install"
 ---
 
 ## Beskrivelse

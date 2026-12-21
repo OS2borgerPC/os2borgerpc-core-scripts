@@ -23,6 +23,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "printer_princh_add"
 ---
 
 ## Beskrivelse

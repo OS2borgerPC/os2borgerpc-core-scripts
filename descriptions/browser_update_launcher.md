@@ -11,6 +11,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "browser_update_launcher"
 ---
 
 ## Beskrivelse

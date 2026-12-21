@@ -15,6 +15,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "desktop_launcher_program_shortcut"
 ---
 
 ## Beskrivelse

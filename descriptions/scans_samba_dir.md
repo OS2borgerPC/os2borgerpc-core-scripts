@@ -26,6 +26,7 @@ parameters:
     mandatory: false
 compatibility:
   - "BorgerPC"
+uid: "scans_samba_dir"
 ---
 
 ## Beskrivelse

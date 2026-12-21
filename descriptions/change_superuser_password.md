@@ -16,6 +16,7 @@ compatibility:
   - "22.04"
   - "BorgerPC"
   - "Kiosk"
+uid: "change_superuser_password"
 ---
 
 ## Beskrivelse

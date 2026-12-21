@@ -13,6 +13,7 @@ compatibility:
   - "BorgerPC"
 included_in_image: true
 hidden: true
+uid: "lightdm_greeter_setup_scripts"
 ---
 
 ## Beskrivelse

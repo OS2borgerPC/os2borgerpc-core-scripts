@@ -16,3 +16,17 @@ When drafting a release, the "Generate release notes" feature, as mentioned in t
 - A release is a tagged (versioned) package containing all the scripts.
 - Each script is versioned individually (see the respective `*.md` files for version numbers).
 - Because each script is individually versioned, some scripts may remain unchanged between releases, even if the overall package is updated.
+
+# Conventions
+
+## Script UIDs
+
+Each core script's Markdown file must define a unique `uid` in its YAML front matter.
+The UID consists of lowercase words separated by underscores, for example:
+
+```yaml
+uid: "suspend_after_time"
+```
+
+For new scripts, use the Markdown filename without `.md` where practical. Once
+assigned, a UID must not change, even if the script's filename or content changes.

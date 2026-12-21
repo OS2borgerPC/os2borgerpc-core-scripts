@@ -15,6 +15,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "BorgerPC"
+uid: "autostart_program"
 ---
 
 ## Beskrivelse

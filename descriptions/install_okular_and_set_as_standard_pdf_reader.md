@@ -11,6 +11,7 @@ compatibility:
   - "22.04"
   - "BorgerPC"
 included_in_image: true
+uid: "install_okular_and_set_as_standard_pdf_reader"
 ---
 
 ## Beskrivelse

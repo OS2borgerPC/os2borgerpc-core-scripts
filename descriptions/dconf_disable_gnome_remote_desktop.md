@@ -12,6 +12,7 @@ compatibility:
   - "22.04"
   - "BorgerPC"
 included_in_image: true
+uid: "dconf_disable_gnome_remote_desktop"
 ---
 
 ## Beskrivelse

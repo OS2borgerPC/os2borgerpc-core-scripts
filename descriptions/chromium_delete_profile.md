@@ -7,6 +7,7 @@ parameters:
 compatibility:  
   - "22.04"
   - "Kiosk"
+uid: "chromium_delete_profile"
 ---
 
 ## Beskrivelse
